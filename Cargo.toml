@@ -1,0 +1,11 @@
+[package]
+name = "restash"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "An embeddable LSM-tree key-value store with crash recovery"
+
+[dependencies]
+
+[profile.release]
+lto = true

@@ -1,0 +1,7 @@
+.git
+target
+bin
+obj
+node_modules
+__pycache__
+.env
